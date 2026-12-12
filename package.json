@@ -1,0 +1,37 @@
+{
+  "name": "nev-monorepo",
+  "private": true,
+  "version": "0.8.0",
+  "description": "Nev.js — a zero-build JavaScript framework family: NevF (frontend), NevB (backend), NevG (game), Nev (fullstack).",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "test:f": "node scripts/test.mjs nevf",
+    "test:b": "node scripts/test.mjs nevb",
+    "test:g": "node scripts/test.mjs nevg",
+    "test:g3": "node scripts/test.mjs nevgthree",
+    "test:fullstack": "node scripts/test.mjs nev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "three": "^0.187.0"
+  },
+  "author": "AdityaDevID",
+  "contributors": [
+    {
+      "name": "AunuHost",
+      "url": "https://github.com/AunuHost"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdityaDevID/nevjs.git"
+  },
+  "homepage": "https://github.com/AdityaDevID/nevjs#readme"
+}
